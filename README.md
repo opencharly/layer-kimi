@@ -57,6 +57,6 @@ After the image is built:
 
 - Owning skill: `/charly-coder:kimi` — the Moonshot Kimi Code CLI
 - Runtime parent: `/charly-coder:nodejs`
-- Sibling AI CLIs: `/charly-coder:claude-code`, `/charly-coder:codex`, `/charly-coder:gemini`, `/charly-coder:forgecode`
+- Sibling AI CLIs: `/charly-coder:claude-code`, `/charly-coder:codex`
 - [`opencharly/charly`](https://github.com/opencharly/charly) — the charly CLI and image builder
 - [`opencharly/opencharly`](https://github.com/opencharly/opencharly) — the umbrella
