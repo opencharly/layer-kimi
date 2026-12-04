@@ -49,8 +49,7 @@ After the image is built:
 - `charly.yml` — the `kimi:` candy entity: the `nodejs` require, the `check:`
   assertions, and the embedded `skill:` entity.
 - `package.json` — pins the `@moonshot-ai/kimi-code` npm package.
-- `CHANGELOG/` — per-CalVer release notes.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
